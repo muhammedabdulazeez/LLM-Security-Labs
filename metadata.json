@@ -1,0 +1,6 @@
+{
+  "name": "LLM Security Labs — Muhammed Abdulazeez",
+  "description": "Two-lab interactive LLM security research suite (Excessive Agency & API Command Injection), documentation, and portfolio README studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
